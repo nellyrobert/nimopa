@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nimopa Landing Page 🚀
 
 Stunning Next.js landing page for Nimopa - institutional-grade asset tokenization infrastructure.
@@ -297,3 +298,6 @@ npm run build
 **Built with ❤️ for Nimopa**
 
 Ready to tokenize the world! 🌍✨
+=======
+# nimopa
+>>>>>>> c43cb491e9223796d6c5560e768a2490fad3a64c
